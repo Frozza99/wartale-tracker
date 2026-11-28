@@ -3598,6 +3598,17 @@
               "gain": 0
             }
           ]
+        },
+        "𝑵𝒆𝒊𝒕𝒉𝒆𝒓": {
+          "class": "Desconhecida",
+          "clanIconUrl": null,
+          "history": [
+            {
+              "date": "2026-11-28",
+              "value": 10,
+              "gain": 0
+            }
+          ]
         }
       }
     },
@@ -9802,6 +9813,11 @@
             },
             {
               "date": "2026-09-12",
+              "value": 0,
+              "gain": 0
+            },
+            {
+              "date": "2026-11-28",
               "value": 0,
               "gain": 0
             }
@@ -17784,9 +17800,31 @@
               "gain": 0
             }
           ]
+        },
+        "+A+": {
+          "class": "Desconhecida",
+          "clanIconUrl": null,
+          "history": [
+            {
+              "date": "2026-11-28",
+              "value": 0,
+              "gain": 0
+            }
+          ]
+        },
+        "+U+": {
+          "class": "Desconhecida",
+          "clanIconUrl": "https://user.wartale.com/clanicons/1000037373.png",
+          "history": [
+            {
+              "date": "2026-11-28",
+              "value": 0,
+              "gain": 0
+            }
+          ]
         }
       }
     }
   },
-  "updatedAt": "2026-11-28T18:00:20.507Z"
+  "updatedAt": "2026-11-28T23:52:38.646Z"
 }
