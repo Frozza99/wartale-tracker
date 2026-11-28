@@ -5337,6 +5337,11 @@
               "date": "2026-10-11",
               "value": 10,
               "gain": 0
+            },
+            {
+              "date": "2026-11-28",
+              "value": 10,
+              "gain": 0
             }
           ]
         },
@@ -9690,6 +9695,11 @@
               "date": "2026-11-21",
               "value": 0,
               "gain": 0
+            },
+            {
+              "date": "2026-11-28",
+              "value": 0,
+              "gain": 0
             }
           ]
         },
@@ -9845,6 +9855,11 @@
             },
             {
               "date": "2026-11-21",
+              "value": 0,
+              "gain": 0
+            },
+            {
+              "date": "2026-11-28",
               "value": 0,
               "gain": 0
             }
@@ -10835,6 +10850,11 @@
               "date": "2026-11-21",
               "value": 0,
               "gain": 0
+            },
+            {
+              "date": "2026-11-28",
+              "value": 0,
+              "gain": 0
             }
           ]
         },
@@ -10955,6 +10975,11 @@
             },
             {
               "date": "2026-11-15",
+              "value": 0,
+              "gain": 0
+            },
+            {
+              "date": "2026-11-28",
               "value": 0,
               "gain": 0
             }
@@ -14235,6 +14260,11 @@
               "date": "2026-11-21",
               "value": 0,
               "gain": 0
+            },
+            {
+              "date": "2026-11-28",
+              "value": 0,
+              "gain": 0
             }
           ]
         },
@@ -17227,6 +17257,11 @@
               "date": "2026-11-07",
               "value": 0,
               "gain": 0
+            },
+            {
+              "date": "2026-11-28",
+              "value": 0,
+              "gain": 0
             }
           ]
         },
@@ -17705,9 +17740,53 @@
               "gain": 0
             }
           ]
+        },
+        "#Tócame": {
+          "class": "Desconhecida",
+          "clanIconUrl": null,
+          "history": [
+            {
+              "date": "2026-11-28",
+              "value": 0,
+              "gain": 0
+            }
+          ]
+        },
+        "$17y$": {
+          "class": "Desconhecida",
+          "clanIconUrl": "https://user.wartale.com/clanicons/1000036353.png",
+          "history": [
+            {
+              "date": "2026-11-28",
+              "value": 0,
+              "gain": 0
+            }
+          ]
+        },
+        "-.-T-.-": {
+          "class": "Desconhecida",
+          "clanIconUrl": "https://user.wartale.com/clanicons/1000035705.png",
+          "history": [
+            {
+              "date": "2026-11-28",
+              "value": 0,
+              "gain": 0
+            }
+          ]
+        },
+        "-1k-": {
+          "class": "Desconhecida",
+          "clanIconUrl": "https://user.wartale.com/clanicons/1000037055.png",
+          "history": [
+            {
+              "date": "2026-11-28",
+              "value": 0,
+              "gain": 0
+            }
+          ]
         }
       }
     }
   },
-  "updatedAt": "2026-11-28T09:55:28.016Z"
+  "updatedAt": "2026-11-28T18:00:20.507Z"
 }
