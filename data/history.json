@@ -9049,11 +9049,6 @@
           "clanIconUrl": "https://user.wartale.com/clanicons/1000034842.png",
           "history": [
             {
-              "date": "2026-09-17",
-              "value": 11121,
-              "gain": 0
-            },
-            {
               "date": "2026-09-18",
               "value": 10262,
               "gain": 0
@@ -9347,6 +9342,11 @@
               "date": "2026-11-28",
               "value": 4412,
               "gain": 0
+            },
+            {
+              "date": "2026-11-29",
+              "value": 2688,
+              "gain": 0
             }
           ]
         },
@@ -9354,11 +9354,6 @@
           "class": "Desconhecida",
           "clanIconUrl": "https://user.wartale.com/clanicons/1000034842.png",
           "history": [
-            {
-              "date": "2026-09-27",
-              "value": 2427,
-              "gain": 2037
-            },
             {
               "date": "2026-09-28",
               "value": 6395,
@@ -9652,6 +9647,11 @@
             {
               "date": "2026-11-28",
               "value": 8310,
+              "gain": 0
+            },
+            {
+              "date": "2026-11-29",
+              "value": 5175,
               "gain": 0
             }
           ]
@@ -11242,6 +11242,11 @@
               "date": "2026-10-14",
               "value": 5496,
               "gain": 0
+            },
+            {
+              "date": "2026-11-29",
+              "value": 6390,
+              "gain": 894
             }
           ]
         },
@@ -11426,7 +11431,7 @@
         },
         "Khanh♫Khấm♫Khá": {
           "class": "Desconhecida",
-          "clanIconUrl": "https://user.wartale.com/clanicons/1000037943.png",
+          "clanIconUrl": null,
           "history": [
             {
               "date": "2026-08-09",
@@ -11632,6 +11637,11 @@
               "date": "2026-11-28",
               "value": 3428,
               "gain": 0
+            },
+            {
+              "date": "2026-11-29",
+              "value": 3891,
+              "gain": 463
             }
           ]
         },
@@ -12802,6 +12812,11 @@
             {
               "date": "2026-11-28",
               "value": 3362,
+              "gain": 0
+            },
+            {
+              "date": "2026-11-29",
+              "value": 1819,
               "gain": 0
             }
           ]
@@ -14449,11 +14464,6 @@
           "clanIconUrl": "https://user.wartale.com/clanicons/1000036231.png",
           "history": [
             {
-              "date": "2026-09-16",
-              "value": 5159,
-              "gain": 0
-            },
-            {
               "date": "2026-09-17",
               "value": 4809,
               "gain": 0
@@ -14747,6 +14757,11 @@
               "date": "2026-11-21",
               "value": 4735,
               "gain": 0
+            },
+            {
+              "date": "2026-11-29",
+              "value": 5409,
+              "gain": 674
             }
           ]
         },
@@ -15882,12 +15897,17 @@
         },
         "-BigDaddy-": {
           "class": "Desconhecida",
-          "clanIconUrl": "https://user.wartale.com/clanicons/1000036927.png",
+          "clanIconUrl": null,
           "history": [
             {
               "date": "2026-10-04",
               "value": 1243,
               "gain": 0
+            },
+            {
+              "date": "2026-11-29",
+              "value": 4134,
+              "gain": 2891
             }
           ]
         },
@@ -16190,6 +16210,11 @@
             {
               "date": "2026-11-28",
               "value": 12013,
+              "gain": 0
+            },
+            {
+              "date": "2026-11-29",
+              "value": 9983,
               "gain": 0
             }
           ]
@@ -17897,9 +17922,31 @@
               "gain": 0
             }
           ]
+        },
+        "DoohBaaH🍑": {
+          "class": "Desconhecida",
+          "clanIconUrl": "https://user.wartale.com/clanicons/1000006329.png",
+          "history": [
+            {
+              "date": "2026-11-29",
+              "value": 4459,
+              "gain": 0
+            }
+          ]
+        },
+        "[L]azy": {
+          "class": "Desconhecida",
+          "clanIconUrl": "https://user.wartale.com/clanicons/1000006329.png",
+          "history": [
+            {
+              "date": "2026-11-29",
+              "value": 2172,
+              "gain": 0
+            }
+          ]
         }
       }
     }
   },
-  "updatedAt": "2026-11-29T06:17:46.094Z"
+  "updatedAt": "2026-11-29T15:47:09.018Z"
 }
