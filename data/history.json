@@ -9,11 +9,6 @@
           "clanIconUrl": null,
           "history": [
             {
-              "date": "2026-10-04",
-              "value": 10,
-              "gain": 0
-            },
-            {
               "date": "2026-10-05",
               "value": 10,
               "gain": 0
@@ -305,6 +300,11 @@
             },
             {
               "date": "2026-12-02",
+              "value": 10,
+              "gain": 0
+            },
+            {
+              "date": "2026-12-03",
               "value": 10,
               "gain": 0
             }
@@ -315,11 +315,6 @@
           "clanIconUrl": null,
           "history": [
             {
-              "date": "2026-10-04",
-              "value": 10,
-              "gain": 0
-            },
-            {
               "date": "2026-10-05",
               "value": 10,
               "gain": 0
@@ -611,6 +606,11 @@
             },
             {
               "date": "2026-12-02",
+              "value": 10,
+              "gain": 0
+            },
+            {
+              "date": "2026-12-03",
               "value": 10,
               "gain": 0
             }
@@ -621,11 +621,6 @@
           "clanIconUrl": null,
           "history": [
             {
-              "date": "2026-10-04",
-              "value": 10,
-              "gain": 0
-            },
-            {
               "date": "2026-10-05",
               "value": 10,
               "gain": 0
@@ -917,6 +912,11 @@
             },
             {
               "date": "2026-12-02",
+              "value": 10,
+              "gain": 0
+            },
+            {
+              "date": "2026-12-03",
               "value": 10,
               "gain": 0
             }
@@ -927,11 +927,6 @@
           "clanIconUrl": null,
           "history": [
             {
-              "date": "2026-10-04",
-              "value": 10,
-              "gain": 0
-            },
-            {
               "date": "2026-10-05",
               "value": 10,
               "gain": 0
@@ -1223,6 +1218,11 @@
             },
             {
               "date": "2026-12-02",
+              "value": 10,
+              "gain": 0
+            },
+            {
+              "date": "2026-12-03",
               "value": 10,
               "gain": 0
             }
@@ -1233,11 +1233,6 @@
           "clanIconUrl": "https://user.wartale.com/clanicons/1000035643.png",
           "history": [
             {
-              "date": "2026-10-04",
-              "value": 10,
-              "gain": 0
-            },
-            {
               "date": "2026-10-05",
               "value": 10,
               "gain": 0
@@ -1529,6 +1524,11 @@
             },
             {
               "date": "2026-12-02",
+              "value": 10,
+              "gain": 0
+            },
+            {
+              "date": "2026-12-03",
               "value": 10,
               "gain": 0
             }
@@ -1539,11 +1539,6 @@
           "clanIconUrl": null,
           "history": [
             {
-              "date": "2026-10-04",
-              "value": 10,
-              "gain": 0
-            },
-            {
               "date": "2026-10-05",
               "value": 10,
               "gain": 0
@@ -1835,6 +1830,11 @@
             },
             {
               "date": "2026-12-02",
+              "value": 10,
+              "gain": 0
+            },
+            {
+              "date": "2026-12-03",
               "value": 10,
               "gain": 0
             }
@@ -2578,11 +2578,6 @@
           "clanIconUrl": "https://user.wartale.com/clanicons/1000038013.png",
           "history": [
             {
-              "date": "2026-10-04",
-              "value": 10,
-              "gain": 0
-            },
-            {
               "date": "2026-10-05",
               "value": 10,
               "gain": 0
@@ -2874,6 +2869,11 @@
             },
             {
               "date": "2026-12-02",
+              "value": 10,
+              "gain": 0
+            },
+            {
+              "date": "2026-12-03",
               "value": 10,
               "gain": 0
             }
@@ -2940,11 +2940,6 @@
           "clanIconUrl": null,
           "history": [
             {
-              "date": "2026-10-04",
-              "value": 10,
-              "gain": 0
-            },
-            {
               "date": "2026-10-05",
               "value": 10,
               "gain": 0
@@ -3236,6 +3231,11 @@
             },
             {
               "date": "2026-12-02",
+              "value": 10,
+              "gain": 0
+            },
+            {
+              "date": "2026-12-03",
               "value": 10,
               "gain": 0
             }
@@ -3616,6 +3616,11 @@
               "date": "2026-12-02",
               "value": 10,
               "gain": 0
+            },
+            {
+              "date": "2026-12-03",
+              "value": 10,
+              "gain": 0
             }
           ]
         },
@@ -3647,6 +3652,11 @@
               "date": "2026-12-02",
               "value": 10,
               "gain": 0
+            },
+            {
+              "date": "2026-12-03",
+              "value": 10,
+              "gain": 0
             }
           ]
         }
@@ -3657,13 +3667,8 @@
       "entries": {
         "Ludriel": {
           "class": "Desconhecida",
-          "clanIconUrl": "https://user.wartale.com/clanicons/1000034695.png",
+          "clanIconUrl": null,
           "history": [
-            {
-              "date": "2026-10-04",
-              "value": 10,
-              "gain": 0
-            },
             {
               "date": "2026-10-05",
               "value": 10,
@@ -3956,6 +3961,11 @@
             },
             {
               "date": "2026-12-02",
+              "value": 10,
+              "gain": 0
+            },
+            {
+              "date": "2026-12-03",
               "value": 10,
               "gain": 0
             }
@@ -3966,11 +3976,6 @@
           "clanIconUrl": "https://user.wartale.com/clanicons/1000035295.png",
           "history": [
             {
-              "date": "2026-10-04",
-              "value": 10,
-              "gain": 0
-            },
-            {
               "date": "2026-10-05",
               "value": 10,
               "gain": 0
@@ -4262,6 +4267,11 @@
             },
             {
               "date": "2026-12-02",
+              "value": 10,
+              "gain": 0
+            },
+            {
+              "date": "2026-12-03",
               "value": 10,
               "gain": 0
             }
@@ -4272,11 +4282,6 @@
           "clanIconUrl": null,
           "history": [
             {
-              "date": "2026-10-04",
-              "value": 10,
-              "gain": 0
-            },
-            {
               "date": "2026-10-05",
               "value": 10,
               "gain": 0
@@ -4568,6 +4573,11 @@
             },
             {
               "date": "2026-12-02",
+              "value": 10,
+              "gain": 0
+            },
+            {
+              "date": "2026-12-03",
               "value": 10,
               "gain": 0
             }
@@ -4578,11 +4588,6 @@
           "clanIconUrl": null,
           "history": [
             {
-              "date": "2026-10-04",
-              "value": 10,
-              "gain": 0
-            },
-            {
               "date": "2026-10-05",
               "value": 10,
               "gain": 0
@@ -4874,6 +4879,11 @@
             },
             {
               "date": "2026-12-02",
+              "value": 10,
+              "gain": 0
+            },
+            {
+              "date": "2026-12-03",
               "value": 10,
               "gain": 0
             }
@@ -4884,11 +4894,6 @@
           "clanIconUrl": "https://user.wartale.com/clanicons/1000006329.png",
           "history": [
             {
-              "date": "2026-10-04",
-              "value": 10,
-              "gain": 0
-            },
-            {
               "date": "2026-10-05",
               "value": 10,
               "gain": 0
@@ -5180,6 +5185,11 @@
             },
             {
               "date": "2026-12-02",
+              "value": 10,
+              "gain": 0
+            },
+            {
+              "date": "2026-12-03",
               "value": 10,
               "gain": 0
             }
@@ -5413,6 +5423,11 @@
               "date": "2026-12-02",
               "value": 10,
               "gain": 0
+            },
+            {
+              "date": "2026-12-03",
+              "value": 10,
+              "gain": 0
             }
           ]
         },
@@ -5420,11 +5435,6 @@
           "class": "Desconhecida",
           "clanIconUrl": "https://user.wartale.com/clanicons/1000037238.png",
           "history": [
-            {
-              "date": "2026-10-04",
-              "value": 10,
-              "gain": 0
-            },
             {
               "date": "2026-10-05",
               "value": 10,
@@ -5717,6 +5727,11 @@
             },
             {
               "date": "2026-12-02",
+              "value": 10,
+              "gain": 0
+            },
+            {
+              "date": "2026-12-03",
               "value": 10,
               "gain": 0
             }
@@ -5727,11 +5742,6 @@
           "clanIconUrl": "https://user.wartale.com/clanicons/1000037484.png",
           "history": [
             {
-              "date": "2026-10-04",
-              "value": 10,
-              "gain": 0
-            },
-            {
               "date": "2026-10-05",
               "value": 10,
               "gain": 0
@@ -6023,6 +6033,11 @@
             },
             {
               "date": "2026-12-02",
+              "value": 10,
+              "gain": 0
+            },
+            {
+              "date": "2026-12-03",
               "value": 10,
               "gain": 0
             }
@@ -7680,6 +7695,11 @@
               "date": "2026-12-02",
               "value": 10,
               "gain": 0
+            },
+            {
+              "date": "2026-12-03",
+              "value": 10,
+              "gain": 0
             }
           ]
         },
@@ -7714,6 +7734,11 @@
             },
             {
               "date": "2026-12-02",
+              "value": 10,
+              "gain": 0
+            },
+            {
+              "date": "2026-12-03",
               "value": 10,
               "gain": 0
             }
@@ -9430,11 +9455,6 @@
           "clanIconUrl": "https://user.wartale.com/clanicons/1000034842.png",
           "history": [
             {
-              "date": "2026-10-01",
-              "value": 9652,
-              "gain": 1587
-            },
-            {
               "date": "2026-10-02",
               "value": 9801,
               "gain": 149
@@ -9728,6 +9748,11 @@
               "date": "2026-12-02",
               "value": 8188,
               "gain": 957
+            },
+            {
+              "date": "2026-12-03",
+              "value": 10664,
+              "gain": 2476
             }
           ]
         },
@@ -11337,6 +11362,11 @@
               "date": "2026-12-02",
               "value": 6543,
               "gain": 322
+            },
+            {
+              "date": "2026-12-03",
+              "value": 10216,
+              "gain": 3673
             }
           ]
         },
@@ -11747,6 +11777,11 @@
               "date": "2026-12-02",
               "value": 4283,
               "gain": 765
+            },
+            {
+              "date": "2026-12-03",
+              "value": 8162,
+              "gain": 3879
             }
           ]
         },
@@ -12121,6 +12156,11 @@
               "date": "2026-11-14",
               "value": 2476,
               "gain": 0
+            },
+            {
+              "date": "2026-12-03",
+              "value": 3627,
+              "gain": 1151
             }
           ]
         },
@@ -12938,6 +12978,11 @@
               "date": "2026-12-02",
               "value": 9952,
               "gain": 1953
+            },
+            {
+              "date": "2026-12-03",
+              "value": 9183,
+              "gain": 0
             }
           ]
         },
@@ -14589,11 +14634,6 @@
           "clanIconUrl": "https://user.wartale.com/clanicons/1000036231.png",
           "history": [
             {
-              "date": "2026-09-20",
-              "value": 2126,
-              "gain": 0
-            },
-            {
               "date": "2026-09-27",
               "value": 1378,
               "gain": 0
@@ -14887,6 +14927,11 @@
               "date": "2026-12-02",
               "value": 8239,
               "gain": 2543
+            },
+            {
+              "date": "2026-12-03",
+              "value": 11880,
+              "gain": 3641
             }
           ]
         },
@@ -16048,6 +16093,11 @@
               "date": "2026-12-02",
               "value": 4132,
               "gain": 459
+            },
+            {
+              "date": "2026-12-03",
+              "value": 5044,
+              "gain": 912
             }
           ]
         },
@@ -16371,6 +16421,11 @@
               "date": "2026-12-02",
               "value": 10512,
               "gain": 887
+            },
+            {
+              "date": "2026-12-03",
+              "value": 14424,
+              "gain": 3912
             }
           ]
         },
@@ -18111,6 +18166,11 @@
               "date": "2026-12-02",
               "value": 6128,
               "gain": 1153
+            },
+            {
+              "date": "2026-12-03",
+              "value": 8303,
+              "gain": 2175
             }
           ]
         },
@@ -18127,11 +18187,16 @@
               "date": "2026-11-30",
               "value": 2025,
               "gain": 0
+            },
+            {
+              "date": "2026-12-03",
+              "value": 3742,
+              "gain": 1717
             }
           ]
         }
       }
     }
   },
-  "updatedAt": "2026-12-02T02:02:48.201Z"
+  "updatedAt": "2026-12-03T00:54:05.889Z"
 }
