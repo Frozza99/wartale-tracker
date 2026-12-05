@@ -18189,6 +18189,11 @@
               "date": "2026-11-28",
               "value": 3763,
               "gain": 0
+            },
+            {
+              "date": "2026-12-05",
+              "value": 0,
+              "gain": 0
             }
           ]
         },
@@ -18334,9 +18339,108 @@
               "gain": 0
             }
           ]
+        },
+        "SouTeuFan": {
+          "class": "Desconhecida",
+          "clanIconUrl": null,
+          "history": [
+            {
+              "date": "2026-12-05",
+              "value": 700,
+              "gain": 0
+            }
+          ]
+        },
+        "SPDown☺": {
+          "class": "Desconhecida",
+          "clanIconUrl": "https://user.wartale.com/clanicons/1000036703.png",
+          "history": [
+            {
+              "date": "2026-12-05",
+              "value": 0,
+              "gain": 0
+            }
+          ]
+        },
+        "SpeedBuffs": {
+          "class": "Desconhecida",
+          "clanIconUrl": null,
+          "history": [
+            {
+              "date": "2026-12-05",
+              "value": 0,
+              "gain": 0
+            }
+          ]
+        },
+        "SPL38": {
+          "class": "Desconhecida",
+          "clanIconUrl": "https://user.wartale.com/clanicons/1000037636.png",
+          "history": [
+            {
+              "date": "2026-12-05",
+              "value": 0,
+              "gain": 0
+            }
+          ]
+        },
+        "Spy.": {
+          "class": "Desconhecida",
+          "clanIconUrl": null,
+          "history": [
+            {
+              "date": "2026-12-05",
+              "value": 0,
+              "gain": 0
+            }
+          ]
+        },
+        "Sr-Okira": {
+          "class": "Desconhecida",
+          "clanIconUrl": null,
+          "history": [
+            {
+              "date": "2026-12-05",
+              "value": 0,
+              "gain": 0
+            }
+          ]
+        },
+        "SrSinistro": {
+          "class": "Desconhecida",
+          "clanIconUrl": "https://user.wartale.com/clanicons/1000037831.png",
+          "history": [
+            {
+              "date": "2026-12-05",
+              "value": 0,
+              "gain": 0
+            }
+          ]
+        },
+        "SS'": {
+          "class": "Desconhecida",
+          "clanIconUrl": null,
+          "history": [
+            {
+              "date": "2026-12-05",
+              "value": 0,
+              "gain": 0
+            }
+          ]
+        },
+        "sscorpss000002": {
+          "class": "Desconhecida",
+          "clanIconUrl": null,
+          "history": [
+            {
+              "date": "2026-12-05",
+              "value": 0,
+              "gain": 0
+            }
+          ]
         }
       }
     }
   },
-  "updatedAt": "2026-12-05T12:28:45.295Z"
+  "updatedAt": "2026-12-05T20:49:35.248Z"
 }
