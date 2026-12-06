@@ -7559,7 +7559,7 @@
         },
         "Purple_Rain": {
           "class": "Desconhecida",
-          "clanIconUrl": "https://user.wartale.com/clanicons/1000037888.png",
+          "clanIconUrl": null,
           "history": [
             {
               "date": "2026-10-28",
@@ -8799,8 +8799,8 @@
             },
             {
               "date": "2026-12-06",
-              "value": 9901,
-              "gain": 7181
+              "value": 10083,
+              "gain": 7363
             }
           ]
         },
@@ -9525,8 +9525,8 @@
             },
             {
               "date": "2026-12-06",
-              "value": 6737,
-              "gain": 4378
+              "value": 6603,
+              "gain": 4244
             }
           ]
         },
@@ -9831,8 +9831,8 @@
             },
             {
               "date": "2026-12-06",
-              "value": 12564,
-              "gain": 561
+              "value": 13080,
+              "gain": 1077
             }
           ]
         },
@@ -11460,7 +11460,7 @@
             },
             {
               "date": "2026-12-06",
-              "value": 9908,
+              "value": 9874,
               "gain": 0
             }
           ]
@@ -11646,7 +11646,7 @@
         },
         "Khanh♫Khấm♫Khá": {
           "class": "Desconhecida",
-          "clanIconUrl": "https://user.wartale.com/clanicons/1000037943.png",
+          "clanIconUrl": null,
           "history": [
             {
               "date": "2026-08-09",
@@ -11890,7 +11890,7 @@
             },
             {
               "date": "2026-12-06",
-              "value": 7135,
+              "value": 7658,
               "gain": 0
             }
           ]
@@ -13982,8 +13982,8 @@
             },
             {
               "date": "2026-12-06",
-              "value": 5274,
-              "gain": 0
+              "value": 5450,
+              "gain": 99
             }
           ]
         },
@@ -14474,7 +14474,7 @@
         },
         "-T0nyH0ang-": {
           "class": "Desconhecida",
-          "clanIconUrl": "https://user.wartale.com/clanicons/1000037943.png",
+          "clanIconUrl": null,
           "history": [
             {
               "date": "2026-09-09",
@@ -14645,6 +14645,11 @@
               "date": "2026-12-05",
               "value": 5508,
               "gain": 0
+            },
+            {
+              "date": "2026-12-06",
+              "value": 5997,
+              "gain": 489
             }
           ]
         },
@@ -15080,7 +15085,7 @@
             },
             {
               "date": "2026-12-06",
-              "value": 7340,
+              "value": 7194,
               "gain": 0
             }
           ]
@@ -16604,7 +16609,7 @@
             },
             {
               "date": "2026-12-06",
-              "value": 7455,
+              "value": 7313,
               "gain": 0
             }
           ]
@@ -17912,7 +17917,7 @@
         },
         "-Solace-": {
           "class": "Desconhecida",
-          "clanIconUrl": "https://user.wartale.com/clanicons/1000037943.png",
+          "clanIconUrl": null,
           "history": [
             {
               "date": "2026-11-08",
@@ -17941,8 +17946,8 @@
             },
             {
               "date": "2026-12-06",
-              "value": 5708,
-              "gain": 2811
+              "value": 5963,
+              "gain": 3066
             }
           ]
         },
@@ -18570,5 +18575,5 @@
       }
     }
   },
-  "updatedAt": "2026-12-06T10:43:39.524Z"
+  "updatedAt": "2026-12-06T19:05:25.568Z"
 }
