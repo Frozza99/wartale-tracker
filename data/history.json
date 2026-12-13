@@ -8589,7 +8589,7 @@
         },
         "No[A]h": {
           "class": "Desconhecida",
-          "clanIconUrl": "https://user.wartale.com/clanicons/1000006329.png",
+          "clanIconUrl": "https://user.wartale.com/clanicons/1000035295.png",
           "history": [
             {
               "date": "2026-07-29",
@@ -8769,6 +8769,11 @@
             {
               "date": "2026-10-08",
               "value": 9986,
+              "gain": 0
+            },
+            {
+              "date": "2026-12-13",
+              "value": 8033,
               "gain": 0
             }
           ]
@@ -9419,11 +9424,6 @@
           "clanIconUrl": "https://user.wartale.com/clanicons/1000034842.png",
           "history": [
             {
-              "date": "2026-09-27",
-              "value": 5346,
-              "gain": 1204
-            },
-            {
               "date": "2026-09-28",
               "value": 8648,
               "gain": 3302
@@ -9717,6 +9717,11 @@
               "date": "2026-12-12",
               "value": 12844,
               "gain": 52
+            },
+            {
+              "date": "2026-12-13",
+              "value": 9351,
+              "gain": 0
             }
           ]
         },
@@ -10021,7 +10026,7 @@
             },
             {
               "date": "2026-12-13",
-              "value": 1230,
+              "value": 10354,
               "gain": 0
             }
           ]
@@ -11686,6 +11691,11 @@
             {
               "date": "2026-12-12",
               "value": 12533,
+              "gain": 0
+            },
+            {
+              "date": "2026-12-13",
+              "value": 12192,
               "gain": 0
             }
           ]
@@ -14244,6 +14254,11 @@
               "date": "2026-12-07",
               "value": 4929,
               "gain": 0
+            },
+            {
+              "date": "2026-12-13",
+              "value": 8193,
+              "gain": 3264
             }
           ]
         },
@@ -14575,6 +14590,11 @@
               "date": "2026-11-07",
               "value": 3170,
               "gain": 0
+            },
+            {
+              "date": "2026-12-13",
+              "value": 15061,
+              "gain": 11891
             }
           ]
         },
@@ -14950,6 +14970,11 @@
               "date": "2026-12-12",
               "value": 8364,
               "gain": 0
+            },
+            {
+              "date": "2026-12-13",
+              "value": 8438,
+              "gain": 74
             }
           ]
         },
@@ -15088,11 +15113,6 @@
           "class": "Desconhecida",
           "clanIconUrl": "https://user.wartale.com/clanicons/1000036231.png",
           "history": [
-            {
-              "date": "2026-10-07",
-              "value": 22680,
-              "gain": 4410
-            },
             {
               "date": "2026-10-08",
               "value": 21424,
@@ -15387,6 +15407,11 @@
               "date": "2026-12-12",
               "value": 14715,
               "gain": 0
+            },
+            {
+              "date": "2026-12-13",
+              "value": 15762,
+              "gain": 1047
             }
           ]
         },
@@ -16653,11 +16678,6 @@
           "clanIconUrl": "https://user.wartale.com/clanicons/1000006329.png",
           "history": [
             {
-              "date": "2026-10-14",
-              "value": 25681,
-              "gain": 8544
-            },
-            {
               "date": "2026-10-15",
               "value": 28770,
               "gain": 3089
@@ -16950,6 +16970,11 @@
             {
               "date": "2026-12-12",
               "value": 19949,
+              "gain": 0
+            },
+            {
+              "date": "2026-12-13",
+              "value": 10705,
               "gain": 0
             }
           ]
@@ -19023,9 +19048,20 @@
               "gain": 0
             }
           ]
+        },
+        "Oh-Yeah": {
+          "class": "Desconhecida",
+          "clanIconUrl": "https://user.wartale.com/clanicons/1000006329.png",
+          "history": [
+            {
+              "date": "2026-12-13",
+              "value": 9040,
+              "gain": 0
+            }
+          ]
         }
       }
     }
   },
-  "updatedAt": "2026-12-13T03:10:10.631Z"
+  "updatedAt": "2026-12-13T18:15:57.702Z"
 }
