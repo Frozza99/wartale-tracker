@@ -10302,6 +10302,11 @@
               "date": "2026-11-29",
               "value": 0,
               "gain": 0
+            },
+            {
+              "date": "2026-12-19",
+              "value": 0,
+              "gain": 0
             }
           ]
         },
@@ -10467,6 +10472,11 @@
             },
             {
               "date": "2026-11-28",
+              "value": 0,
+              "gain": 0
+            },
+            {
+              "date": "2026-12-19",
               "value": 0,
               "gain": 0
             }
@@ -11470,6 +11480,11 @@
             },
             {
               "date": "2026-11-29",
+              "value": 0,
+              "gain": 0
+            },
+            {
+              "date": "2026-12-19",
               "value": 0,
               "gain": 0
             }
@@ -12757,7 +12772,7 @@
         },
         "-1-": {
           "class": "Desconhecida",
-          "clanIconUrl": "https://user.wartale.com/clanicons/1000035295.png",
+          "clanIconUrl": "https://user.wartale.com/clanicons/1000006329.png",
           "history": [
             {
               "date": "2026-08-15",
@@ -12887,6 +12902,11 @@
             {
               "date": "2026-11-14",
               "value": 2574,
+              "gain": 0
+            },
+            {
+              "date": "2026-12-19",
+              "value": 0,
               "gain": 0
             }
           ]
@@ -14543,10 +14563,15 @@
         },
         "+A": {
           "class": "Desconhecida",
-          "clanIconUrl": null,
+          "clanIconUrl": "https://user.wartale.com/clanicons/1000037909.png",
           "history": [
             {
               "date": "2026-08-29",
+              "value": 0,
+              "gain": 0
+            },
+            {
+              "date": "2026-12-19",
               "value": 0,
               "gain": 0
             }
@@ -15300,6 +15325,11 @@
             },
             {
               "date": "2026-11-29",
+              "value": 0,
+              "gain": 0
+            },
+            {
+              "date": "2026-12-19",
               "value": 0,
               "gain": 0
             }
@@ -18412,6 +18442,11 @@
               "date": "2026-11-29",
               "value": 0,
               "gain": 0
+            },
+            {
+              "date": "2026-12-19",
+              "value": 0,
+              "gain": 0
             }
           ]
         },
@@ -18442,6 +18477,11 @@
             },
             {
               "date": "2026-11-28",
+              "value": 0,
+              "gain": 0
+            },
+            {
+              "date": "2026-12-19",
               "value": 0,
               "gain": 0
             }
@@ -18706,6 +18746,11 @@
             },
             {
               "date": "2026-11-15",
+              "value": 0,
+              "gain": 0
+            },
+            {
+              "date": "2026-12-19",
               "value": 0,
               "gain": 0
             }
@@ -19400,9 +19445,20 @@
               "gain": 0
             }
           ]
+        },
+        "(blackcelta)": {
+          "class": "Desconhecida",
+          "clanIconUrl": "https://user.wartale.com/clanicons/1000037171.png",
+          "history": [
+            {
+              "date": "2026-12-19",
+              "value": 0,
+              "gain": 0
+            }
+          ]
         }
       }
     }
   },
-  "updatedAt": "2026-12-19T16:41:12.964Z"
+  "updatedAt": "2026-12-19T20:04:40.596Z"
 }
