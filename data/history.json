@@ -10416,6 +10416,11 @@
               "date": "2026-11-28",
               "value": 0,
               "gain": 0
+            },
+            {
+              "date": "2026-12-19",
+              "value": 0,
+              "gain": 0
             }
           ]
         },
@@ -19456,9 +19461,31 @@
               "gain": 0
             }
           ]
+        },
+        "-[Ø]Bito": {
+          "class": "Desconhecida",
+          "clanIconUrl": "https://user.wartale.com/clanicons/1000037906.png",
+          "history": [
+            {
+              "date": "2026-12-19",
+              "value": 0,
+              "gain": 0
+            }
+          ]
+        },
+        "-[C]asconha-": {
+          "class": "Desconhecida",
+          "clanIconUrl": null,
+          "history": [
+            {
+              "date": "2026-12-19",
+              "value": 0,
+              "gain": 0
+            }
+          ]
         }
       }
     }
   },
-  "updatedAt": "2026-12-19T20:04:40.596Z"
+  "updatedAt": "2026-12-19T23:18:29.938Z"
 }
