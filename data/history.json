@@ -9625,11 +9625,6 @@
           "clanIconUrl": "https://user.wartale.com/clanicons/1000034842.png",
           "history": [
             {
-              "date": "2026-10-11",
-              "value": 4709,
-              "gain": 0
-            },
-            {
               "date": "2026-10-12",
               "value": 5018,
               "gain": 309
@@ -9923,6 +9918,11 @@
               "date": "2026-12-19",
               "value": 15463,
               "gain": 0
+            },
+            {
+              "date": "2026-12-20",
+              "value": 5986,
+              "gain": 0
             }
           ]
         },
@@ -9930,11 +9930,6 @@
           "class": "Desconhecida",
           "clanIconUrl": "https://user.wartale.com/clanicons/1000034842.png",
           "history": [
-            {
-              "date": "2026-10-18",
-              "value": 4500,
-              "gain": 0
-            },
             {
               "date": "2026-10-19",
               "value": 8607,
@@ -10228,6 +10223,11 @@
             {
               "date": "2026-12-19",
               "value": 15888,
+              "gain": 0
+            },
+            {
+              "date": "2026-12-20",
+              "value": 6577,
               "gain": 0
             }
           ]
@@ -12428,7 +12428,7 @@
         },
         "✦м®_т®uɴԍ™❍✦": {
           "class": "Desconhecida",
-          "clanIconUrl": "https://user.wartale.com/clanicons/1000006329.png",
+          "clanIconUrl": "https://user.wartale.com/clanicons/1000037943.png",
           "history": [
             {
               "date": "2026-08-10",
@@ -12438,6 +12438,11 @@
             {
               "date": "2026-08-11",
               "value": 4635,
+              "gain": 0
+            },
+            {
+              "date": "2026-12-20",
+              "value": 3771,
               "gain": 0
             }
           ]
@@ -14992,6 +14997,11 @@
               "date": "2026-12-16",
               "value": 11007,
               "gain": 789
+            },
+            {
+              "date": "2026-12-20",
+              "value": 3623,
+              "gain": 0
             }
           ]
         },
@@ -15346,6 +15356,11 @@
               "date": "2026-12-19",
               "value": 11107,
               "gain": 0
+            },
+            {
+              "date": "2026-12-20",
+              "value": 7084,
+              "gain": 0
             }
           ]
         },
@@ -15494,11 +15509,6 @@
           "class": "Desconhecida",
           "clanIconUrl": "https://user.wartale.com/clanicons/1000036231.png",
           "history": [
-            {
-              "date": "2026-10-14",
-              "value": 9167,
-              "gain": 3937
-            },
             {
               "date": "2026-10-15",
               "value": 10737,
@@ -15792,6 +15802,11 @@
             {
               "date": "2026-12-19",
               "value": 15439,
+              "gain": 0
+            },
+            {
+              "date": "2026-12-20",
+              "value": 10556,
               "gain": 0
             }
           ]
@@ -17981,6 +17996,11 @@
               "date": "2026-11-09",
               "value": 3486,
               "gain": 0
+            },
+            {
+              "date": "2026-12-20",
+              "value": 4359,
+              "gain": 873
             }
           ]
         },
@@ -19223,6 +19243,11 @@
               "date": "2026-12-04",
               "value": 3453,
               "gain": 0
+            },
+            {
+              "date": "2026-12-20",
+              "value": 3927,
+              "gain": 474
             }
           ]
         },
@@ -19565,9 +19590,31 @@
               "gain": 0
             }
           ]
+        },
+        "Pandita": {
+          "class": "Desconhecida",
+          "clanIconUrl": "https://user.wartale.com/clanicons/1000006329.png",
+          "history": [
+            {
+              "date": "2026-12-20",
+              "value": 8561,
+              "gain": 0
+            }
+          ]
+        },
+        "Zemeckis": {
+          "class": "Desconhecida",
+          "clanIconUrl": "https://user.wartale.com/clanicons/1000037943.png",
+          "history": [
+            {
+              "date": "2026-12-20",
+              "value": 3683,
+              "gain": 0
+            }
+          ]
         }
       }
     }
   },
-  "updatedAt": "2026-12-20T02:10:55.911Z"
+  "updatedAt": "2026-12-20T08:37:40.077Z"
 }
