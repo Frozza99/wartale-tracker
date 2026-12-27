@@ -8895,7 +8895,7 @@
         },
         "No[A]h": {
           "class": "Desconhecida",
-          "clanIconUrl": null,
+          "clanIconUrl": "https://user.wartale.com/clanicons/1000034184.png",
           "history": [
             {
               "date": "2026-07-29",
@@ -9139,8 +9139,8 @@
             },
             {
               "date": "2026-12-27",
-              "value": 10409,
-              "gain": 2205
+              "value": 10368,
+              "gain": 2164
             }
           ]
         },
@@ -10392,7 +10392,7 @@
             },
             {
               "date": "2026-12-27",
-              "value": 7074,
+              "value": 7492,
               "gain": 0
             }
           ]
@@ -12216,7 +12216,7 @@
             },
             {
               "date": "2026-12-27",
-              "value": 4601,
+              "value": 4603,
               "gain": 0
             }
           ]
@@ -12681,7 +12681,7 @@
             },
             {
               "date": "2026-12-27",
-              "value": 3171,
+              "value": 3570,
               "gain": 0
             }
           ]
@@ -13120,7 +13120,7 @@
             },
             {
               "date": "2026-12-27",
-              "value": 3917,
+              "value": 3839,
               "gain": 0
             }
           ]
@@ -16186,7 +16186,7 @@
             },
             {
               "date": "2026-12-27",
-              "value": 5263,
+              "value": 5159,
               "gain": 0
             }
           ]
@@ -16639,7 +16639,7 @@
             },
             {
               "date": "2026-12-27",
-              "value": 3343,
+              "value": 3287,
               "gain": 0
             }
           ]
@@ -17442,7 +17442,7 @@
             },
             {
               "date": "2026-12-27",
-              "value": 3746,
+              "value": 3672,
               "gain": 0
             }
           ]
@@ -20124,7 +20124,18 @@
           "history": [
             {
               "date": "2026-12-27",
-              "value": 3056,
+              "value": 2995,
+              "gain": 0
+            }
+          ]
+        },
+        "Luvox": {
+          "class": "Desconhecida",
+          "clanIconUrl": "https://user.wartale.com/clanicons/1000037048.png",
+          "history": [
+            {
+              "date": "2026-12-27",
+              "value": 3151,
               "gain": 0
             }
           ]
@@ -20132,5 +20143,5 @@
       }
     }
   },
-  "updatedAt": "2026-12-27T09:55:15.509Z"
+  "updatedAt": "2026-12-27T16:50:33.783Z"
 }
